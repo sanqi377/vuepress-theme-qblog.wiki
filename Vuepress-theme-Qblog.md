@@ -1,1 +1,1 @@
-Welcome to the vuepress-theme-qblog wiki!
+![logo](https://www.qblog.cc/images/common/logo.png)

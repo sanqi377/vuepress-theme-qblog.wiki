@@ -89,3 +89,7 @@ tags:
 
 这是测试内容
 ```
+
+运行 `yarn OR npm i` 安装依赖
+
+运行 `yarn dev OR npm run dev` 预览
